@@ -107,6 +107,12 @@
       "address": "250 City Centre Ave",
       "description": "No reservation so we're rolling the dice here folks",
       "image": "img/beyond-the-pale.jpg"
+    },
+    {
+      "name": "The Kwack Pearl",
+      "address": "306 Preston St",
+      "description": "Karaoke perhaps?",
+      "image": "img/kwack-pearl.jpg"
     }
   ],
   "state": {
