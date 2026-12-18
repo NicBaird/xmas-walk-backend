@@ -3,7 +3,7 @@
     {
       "name": "Stephe's House",
       "address": "20 Julian Ave.",
-      "description": "The traditional starting spot.",
+      "description": "The traditional starting spot. Probably will stick around 4 to 5PM",
       "image": "img/20-julian.jpg"
     },
     {
@@ -77,6 +77,36 @@
       "address": "292 Elgin St",
       "description": "I booked two escape rooms for whoever is left!",
       "image": "img/escape-manor.jpg"
+    },
+    {
+      "name": "Moo Shu Ice Cream",
+      "address": "1130 Wellington St W",
+      "description": "Stopping for a hot beverage.",
+      "image": "img/mooshu.png"
+    },
+    {
+      "name": "Tough Luck",
+      "address": "752 Somerset St W",
+      "description": "Quick stop for sparkling ferraris or white ferraris.",
+      "image": "img/tough-luck.jpg"
+    },
+    {
+      "name": "Bar Lupulus",
+      "address": "1 Rideau St",
+      "description": "Small reso for early birds to gather.",
+      "image": "img/bar-lupulus.jpg"
+    },
+    {
+      "name": "Orange Monkey",
+      "address": "250 City Centre Ave",
+      "description": "No reservation so we're rolling the dice here folks",
+      "image": "img/orange-monkey.jpg"
+    },
+    {
+      "name": "Beyond the Pale",
+      "address": "250 City Centre Ave",
+      "description": "No reservation so we're rolling the dice here folks",
+      "image": "img/beyond-the-pale.jpg"
     }
   ],
   "state": {
